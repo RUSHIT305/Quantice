@@ -1,10 +1,10 @@
-﻿#include "tickforge/execution_simulator.hpp"
+#include "quantice/execution_simulator.hpp"
 
 #include <cmath>
 #include <iostream>
 #include <stdexcept>
 
-using namespace tickforge;
+using namespace quantice;
 
 namespace {
 int passed = 0;

@@ -1,4 +1,4 @@
-# TickForge: Order Book Specification
+# Quantice: Order Book Specification
 
 ## 1. Objective
 

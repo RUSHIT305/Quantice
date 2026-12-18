@@ -1,12 +1,12 @@
-#include "tickforge/order_book.hpp"
+#include "quantice/order_book.hpp"
 
 #include <iostream>
 
 int main() {
 
-    tickforge::OrderBook book;
+    quantice::OrderBook book;
 
-    using namespace tickforge;
+    using namespace quantice;
 
     const auto sell_trades = book.add_order({
         1, Side::Sell, 10100, 100
@@ -16,7 +16,7 @@ int main() {
         2, Side::Buy, 10200, 60
     });
 
-    std::cout << "TickForge Market Simulator\n";
+    std::cout << "quantice Market Simulator\n";
     std::cout << "===========================\n";
 
     std::cout << "Sell orders resting: "

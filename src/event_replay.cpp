@@ -1,6 +1,6 @@
-﻿#include "tickforge/event_replay.hpp"
+#include "quantice/event_replay.hpp"
 
-namespace tickforge
+namespace quantice
 {
 
 EventReplay::EventReplay(
@@ -39,4 +39,4 @@ ReplaySummary EventReplay::replay(
     return summary;
 }
 
-} // namespace tickforge
+} // namespace quantice

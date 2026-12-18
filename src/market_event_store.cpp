@@ -1,4 +1,4 @@
-﻿#include "tickforge/market_event_store.hpp"
+#include "quantice/market_event_store.hpp"
 
 #include <charconv>
 #include <fstream>
@@ -10,7 +10,7 @@
 #include <variant>
 #include <vector>
 
-namespace tickforge {
+namespace quantice {
 namespace {
 
 constexpr std::string_view HEADER =
@@ -180,4 +180,4 @@ std::vector<MarketEvent> MarketEventStore::read_csv(
     return events;
 }
 
-} // namespace tickforge
+} // namespace quantice

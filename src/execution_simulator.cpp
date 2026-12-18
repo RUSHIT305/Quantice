@@ -1,8 +1,8 @@
-﻿#include "tickforge/execution_simulator.hpp"
+#include "quantice/execution_simulator.hpp"
 
 #include <stdexcept>
 
-namespace tickforge {
+namespace quantice {
 
 ExecutionSimulator::ExecutionSimulator(OrderBook& book) noexcept
     : book_(book) {}

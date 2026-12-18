@@ -1,11 +1,11 @@
-﻿#pragma once
+#pragma once
 
-#include "tickforge/market_event.hpp"
+#include "quantice/market_event.hpp"
 
 #include <filesystem>
 #include <vector>
 
-namespace tickforge {
+namespace quantice {
 
 class MarketEventStore {
 public:

@@ -8,7 +8,7 @@
 #include <unordered_set>
 #include <vector>
 
-namespace tickforge {
+namespace quantice {
 
 using OrderId = std::uint64_t;
 using Price = std::int64_t;
@@ -86,7 +86,7 @@ public:
     bool validate() const;
 };
 
-} // namespace tickforge
+} // namespace quantice
 
 
 

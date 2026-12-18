@@ -1,12 +1,12 @@
-﻿#pragma once
+#pragma once
 
-#include "tickforge/event_processor.hpp"
-#include "tickforge/order_book.hpp"
+#include "quantice/event_processor.hpp"
+#include "quantice/order_book.hpp"
 
 #include <cstddef>
 #include <vector>
 
-namespace tickforge
+namespace quantice
 {
 
 struct ReplaySummary
@@ -31,4 +31,4 @@ private:
     const OrderBook& book_;
 };
 
-} // namespace tickforge
+} // namespace quantice

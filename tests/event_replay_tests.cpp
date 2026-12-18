@@ -1,10 +1,10 @@
-﻿#include "tickforge/event_replay.hpp"
+#include "quantice/event_replay.hpp"
 
 #include <iostream>
 #include <string_view>
 #include <vector>
 
-using namespace tickforge;
+using namespace quantice;
 
 int passed = 0;
 int failed = 0;
@@ -118,7 +118,7 @@ void test_replay_preserves_event_order()
 
 int main()
 {
-    std::cout << "\nTickForge Event Replay Tests\n\n";
+    std::cout << "\nQuantice Event Replay Tests\n\n";
 
     test_replay_summary();
     test_empty_replay();

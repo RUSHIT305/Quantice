@@ -1,9 +1,9 @@
-﻿#pragma once
+#pragma once
 
-#include "tickforge/execution.hpp"
-#include "tickforge/order_book.hpp"
+#include "quantice/execution.hpp"
+#include "quantice/order_book.hpp"
 
-namespace tickforge {
+namespace quantice {
 
 class ExecutionSimulator {
 public:

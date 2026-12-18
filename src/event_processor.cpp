@@ -1,10 +1,10 @@
-﻿#include "tickforge/event_processor.hpp"
+#include "quantice/event_processor.hpp"
 
 #include <stdexcept>
 #include <type_traits>
 #include <utility>
 
-namespace tickforge
+namespace quantice
 {
 
 EventProcessor::EventProcessor(OrderBook& book) noexcept
@@ -56,4 +56,4 @@ EventResult EventProcessor::process(const MarketEvent& event)
     );
 }
 
-} // namespace tickforge
+} // namespace quantice

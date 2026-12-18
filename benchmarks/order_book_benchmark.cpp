@@ -1,4 +1,4 @@
-﻿#include "tickforge/order_book.hpp"
+#include "quantice/order_book.hpp"
 
 #include <algorithm>
 #include <chrono>
@@ -9,7 +9,7 @@
 #include <string>
 #include <vector>
 
-using namespace tickforge;
+using namespace quantice;
 
 constexpr std::uint64_t ORDER_COUNT = 100000;
 constexpr int WARMUP_RUNS = 1;
@@ -190,7 +190,7 @@ Sample mixed_order_flow_workload()
 
 int main()
 {
-    std::cout << "TickForge Performance Benchmark\n";
+    std::cout << "Quantice Performance Benchmark\n";
     std::cout << "Orders per workload: " << ORDER_COUNT << '\n';
     std::cout << "Warm-up runs: " << WARMUP_RUNS << '\n';
     std::cout << "Measured runs: " << MEASURED_RUNS << "\n\n";

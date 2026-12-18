@@ -1,4 +1,4 @@
-#include "tickforge/order_book.hpp"
+#include "quantice/order_book.hpp"
 
 #include <functional>
 #include <iostream>
@@ -11,7 +11,7 @@
 #include <stdexcept>
 #include <string>
 
-using namespace tickforge;
+using namespace quantice;
 
 namespace {
 
@@ -716,7 +716,7 @@ void test_differential_order_flow() {
 } // namespace
 
 int main() {
-    std::cout << "\nTickForge Order Book Tests\n";
+    std::cout << "\nQuantice Order Book Tests\n";
     std::cout << "==========================\n\n";
 
     test_partial_fill();

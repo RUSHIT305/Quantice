@@ -1,9 +1,9 @@
-﻿#include "tickforge/market_event.hpp"
+#include "quantice/market_event.hpp"
 
 #include <iostream>
 #include <string_view>
 
-using namespace tickforge;
+using namespace quantice;
 
 int passed = 0;
 int failed = 0;
@@ -94,7 +94,7 @@ void test_event_replacement()
 
 int main()
 {
-    std::cout << "\nTickForge Market Event Tests\n\n";
+    std::cout << "\nQuantice Market Event Tests\n\n";
 
     test_add_order_event();
     test_cancel_order_event();

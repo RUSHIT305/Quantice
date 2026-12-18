@@ -1,6 +1,6 @@
-﻿#include "tickforge/market_event.hpp"
+#include "quantice/market_event.hpp"
 
-namespace tickforge
+namespace quantice
 {
 
 std::string_view event_type_name(const MarketEvent& event) noexcept
@@ -13,4 +13,4 @@ std::string_view event_type_name(const MarketEvent& event) noexcept
     return "CANCEL_ORDER";
 }
 
-} // namespace tickforge
+} // namespace quantice

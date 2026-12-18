@@ -1,10 +1,10 @@
-#include "tickforge/order_book.hpp"
+#include "quantice/order_book.hpp"
 
 #include <algorithm>
 #include <iterator>
 #include <stdexcept>
 
-namespace tickforge {
+namespace quantice {
 
 std::vector<Trade> OrderBook::add_order(const Order& order) {
 
@@ -373,7 +373,7 @@ bool OrderBook::validate() const {
 
     return true;
 }
-} // namespace tickforge
+} // namespace quantice
 
 
 

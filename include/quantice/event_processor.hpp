@@ -1,12 +1,12 @@
-﻿#pragma once
+#pragma once
 
-#include "tickforge/market_event.hpp"
-#include "tickforge/order_book.hpp"
+#include "quantice/market_event.hpp"
+#include "quantice/order_book.hpp"
 
 #include <string>
 #include <vector>
 
-namespace tickforge
+namespace quantice
 {
 
 struct EventResult
@@ -28,4 +28,4 @@ private:
     OrderBook& book_;
 };
 
-} // namespace tickforge
+} // namespace quantice

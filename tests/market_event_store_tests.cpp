@@ -1,4 +1,4 @@
-﻿#include "tickforge/market_event_store.hpp"
+#include "quantice/market_event_store.hpp"
 
 #include <filesystem>
 #include <iostream>
@@ -6,7 +6,7 @@
 #include <variant>
 #include <vector>
 
-using namespace tickforge;
+using namespace quantice;
 
 namespace {
 int passed = 0;
@@ -25,7 +25,7 @@ void check(bool condition, const char* name) {
 
 int main() {
     const auto path =
-        std::filesystem::temp_directory_path() / "tickforge_event_store_test.csv";
+        std::filesystem::temp_directory_path() / "Quantice_event_store_test.csv";
 
     const std::vector<MarketEvent> events{
         AddOrderEvent{Order{1, Side::Buy, 100, 10}},

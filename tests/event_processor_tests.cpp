@@ -1,9 +1,9 @@
-﻿#include "tickforge/event_processor.hpp"
+#include "quantice/event_processor.hpp"
 
 #include <iostream>
 #include <string_view>
 
-using namespace tickforge;
+using namespace quantice;
 
 int passed = 0;
 int failed = 0;
@@ -130,7 +130,7 @@ void test_missing_cancellation()
 
 int main()
 {
-    std::cout << "\nTickForge Event Processor Tests\n\n";
+    std::cout << "\nQuantice Event Processor Tests\n\n";
 
     test_add_order();
     test_matching();

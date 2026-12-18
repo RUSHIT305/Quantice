@@ -1,8 +1,8 @@
-# TickForge
+# Quantice
 
 **A C++20 Limit Order Book and Market Execution Simulator**
 
-TickForge is a deterministic, single-instrument market microstructure simulator built to explore exchange-style order matching, event processing, historical replay, and execution simulation.
+Quantice is a deterministic, single-instrument market microstructure simulator built to explore exchange-style order matching, event processing, historical replay, and execution simulation.
 
 ## Features
 
@@ -56,10 +56,10 @@ Latest observed local benchmark:
 
 | Workload | Median ops/s | Minimum ops/s | Maximum ops/s |
 |---|---:|---:|---:|
-| Order insertion | 1,162,135 | 856,255 | 1,506,031 |
-| Order cancellation | 4,280,510 | 3,504,616 | 4,847,075 |
-| Order matching | 1,596,643 | 1,585,412 | 1,634,438 |
-| Mixed order flow | 1,304,242 | 1,092,255 | 1,739,230 |
+| Order insertion | 1,574,431 | 1,194,471 | 1,602,980 |
+| Order cancellation | 4,661,722 | 4,485,311 | 4,939,540 |
+| Order matching | 1,536,896 | 1,356,287 | 1,631,707 |
+| Mixed order flow | 1,783,949 | 1,382,426 | 1,823,034 |
 
 ### Mixed Workload
 
@@ -94,10 +94,10 @@ Run the benchmark:
 
 ## Scope and Limitations
 
-TickForge is a portfolio-scale market microstructure simulator.
+Quantice is a portfolio-scale market microstructure simulator.
 
 It currently supports one instrument and sequential event processing. It does not implement live exchange connectivity, networking, multi-instrument trading, multithreaded matching or advanced market impact models.
 
 ## Author
 
-C++ quantitative development and systems programming portfolio project.cd C:\Users\Anuj\tickforge
+C++ quantitative development and systems programming portfolio project.

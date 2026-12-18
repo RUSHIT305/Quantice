@@ -1,6 +1,6 @@
 ﻿cmake_minimum_required(VERSION 3.20)
 
-project(TickForge
+project(Quantice
     VERSION 0.1.0
     DESCRIPTION "C++20 Market Microstructure Simulator"
     LANGUAGES CXX
@@ -10,7 +10,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-add_library(tickforge_core
+add_library(Quantice_core
     src/order_book.cpp
     src/market_event.cpp
     src/event_processor.cpp
@@ -19,22 +19,22 @@ add_library(tickforge_core
     src/execution_simulator.cpp
 )
 
-target_include_directories(tickforge_core
+target_include_directories(Quantice_core
     PUBLIC include
 )
 
-add_executable(tickforge
+add_executable(Quantice
     src/main.cpp
 )
 
-target_link_libraries(tickforge PRIVATE tickforge_core)
+target_link_libraries(Quantice PRIVATE Quantice_core)
 
 add_executable(order_book_benchmark
     benchmarks/order_book_benchmark.cpp
 )
 
 target_link_libraries(order_book_benchmark
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 enable_testing()
 
@@ -43,7 +43,7 @@ add_executable(order_book_tests
 )
 
 target_link_libraries(order_book_tests
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 
 add_test(NAME OrderBookTests COMMAND order_book_tests)
@@ -54,7 +54,7 @@ add_executable(market_event_tests
 )
 
 target_link_libraries(market_event_tests
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 
 add_test(NAME MarketEventTests COMMAND market_event_tests)
@@ -64,7 +64,7 @@ add_executable(event_processor_tests
 )
 
 target_link_libraries(event_processor_tests
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 
 add_test(NAME EventProcessorTests COMMAND event_processor_tests)
@@ -74,7 +74,7 @@ add_executable(event_replay_tests
 )
 
 target_link_libraries(event_replay_tests
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 
 add_test(NAME EventReplayTests COMMAND event_replay_tests)
@@ -84,7 +84,7 @@ add_executable(market_event_store_tests
 )
 
 target_link_libraries(market_event_store_tests
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 
 add_test(NAME MarketEventStoreTests COMMAND market_event_store_tests)
@@ -95,7 +95,7 @@ add_executable(execution_simulator_tests
 )
 
 target_link_libraries(execution_simulator_tests
-    PRIVATE tickforge_core
+    PRIVATE Quantice_core
 )
 
 add_test(NAME ExecutionSimulatorTests COMMAND execution_simulator_tests)
