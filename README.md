@@ -178,6 +178,5 @@ Not implemented:
 - [Order Book Specification](docs/order-book-specification.md)
 - [Architecture and Design](docs/architecture.md)
 
-## Author
 
-C++ quantitative development and systems programming portfolio project.
+
