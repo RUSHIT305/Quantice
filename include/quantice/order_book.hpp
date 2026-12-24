@@ -86,7 +86,7 @@ public:
     bool validate() const;
 };
 
-} // namespace quantice
+} 
 
 
 
